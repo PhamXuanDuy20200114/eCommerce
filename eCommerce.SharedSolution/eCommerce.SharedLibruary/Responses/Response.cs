@@ -1,4 +1,4 @@
 ﻿namespace eCommerce.SharedLibruary.Responses
 {
-    public class Response(bool Flag = false, string Message = null!);
+    public record Response(bool Flag = false, string Message = null!);
 }

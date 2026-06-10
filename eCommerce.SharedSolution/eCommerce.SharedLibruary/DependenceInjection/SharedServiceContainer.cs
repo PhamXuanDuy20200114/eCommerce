@@ -39,7 +39,7 @@ namespace eCommerce.SharedLibruary.DependenceInjection
             app.UseMiddleware<GlobalException>();
 
             // Regist middleware to block all outsiders API call
-            app.UseMiddleware<ListenToOnlyApiGateway>();
+            //app.UseMiddleware<ListenToOnlyApiGateway>();
 
 
             return app;
